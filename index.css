@@ -1,0 +1,84 @@
+#nav ul{
+    display: flex;
+    justify-content: space-around;
+    list-style: none;
+    background-color: rgba(4,4,39); 
+    padding: 1%;
+    text-transform: capitalize;
+}
+
+nav a{
+    text-decoration: none;
+    color: #ffffff;
+}
+
+#home h2{
+    background-image:linear-gradient(rgba(0,0,0,0.29),rgba(0,0,0,0.290),rgba(0,0,0,0.302))url("https://images.pexels.com/photos/7717090/pexels-photo-7717090.jpeg") ;
+    height: 20vh;
+    background-size: cover;
+    background-repeat: no-repeat;
+    margin-top: 0%;
+    color: #ffffff;
+    text-align: center;
+    font-family: sans-serif;
+}
+
+
+#home h2{
+    padding-top:1%;
+}
+#home {
+    display: flex;
+
+}
+
+.home p{
+    width: 40vw;
+    padding: 10px; 
+    font-family: sans-serif;
+}
+#about{
+    width: 20vw;
+    padding: 1px;
+}
+#about img{
+    width: 20vw;
+    border-radius: 25% 0 25% 0;
+}
+.one{
+    width: 20vw;
+    height: 100px;
+    padding: 1%;
+}
+#tembea-Kenya{
+    font-family: sans-serif;
+    text-align: center;
+    display: flex;
+}
+.gallery{
+    padding: 1%;
+    border: #000 1px dashed;
+    margin: 5px;
+}
+#contact{
+    font-family: sans-serif;
+    margin: auto;
+    text-align: center;
+}
+#contact{
+    color:#fff;
+    margin: auto;
+    background-color: rgb(6,30,65);
+    width: 60vw;
+    padding: 5px;
+
+}
+#footer{
+    text-align: center;
+    font-family: sans-serif;
+    background-color: rgb(11,11,65);
+    color:#fff;
+    padding: 5%;
+    margin-top: 2%;
+
+}
